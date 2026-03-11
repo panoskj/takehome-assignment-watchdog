@@ -1,0 +1,7 @@
+{
+  "kill_script": "./scripts/kill.sh",
+  "processes": [
+    { "name": "processA" },
+    { "name": "processB" }
+  ]
+}
